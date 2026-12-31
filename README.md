@@ -1,2 +1,2 @@
-# desk-cats
-Privacy policy for Desk Cats – Focus Pets.
+# tab-paws
+Privacy policy for TabPaws
